@@ -1,0 +1,8 @@
+to compile the code on Mac:
+clang main.c -o main -I/opt/homebrew/include -L/opt/homebrew/lib -lraylib -framework CoreVideo -framework IOKit -framework Cocoa -framework GLUT -framework OpenGL
+
+to run the program:
+./main
+
+to run any other file that includes raylib in this folder,
+change "main" to the file name
